@@ -1,0 +1,51 @@
+v24.22.1
+
+added 101 packages in 25s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+> nobitex-scanner-android@7.9.25 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+
+> nobitex-scanner-android@7.9.25 android:prepare
+> node scripts/prepare-android.mjs
+
+
+> nobitex-scanner-android@7.9.25 build:web
+> node scripts/build-web.mjs
+
+Web assets for Android prepared in ./www
+✔ Adding native android project in android in 1.72s
+✔ add in 1.72s
+✔ Copying web assets from www to android/app/src/main/assets/public in 100.97ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 9.34ms
+✔ copy android in 197.48ms
+✔ Updating Android plugins in 19.13ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 826.57ms
+✔ Syncing Gradle in 4.95ms
+[success] android platform added!
+Follow the Developer Workflow guide to get building:
+https://capacitorjs.com/docs/basics/workflow
+✔ Copying web assets from www to android/app/src/main/assets/public in 118.80ms
+✔ Creating capacitor.config.json in android/app/src/main/assets in 16.09ms
+✔ copy android in 257.54ms
+✔ Updating Android plugins in 8.53ms
+[info] Found 2 Capacitor plugins for android:
+       @capacitor/app@8.1.2
+       @capacitor/local-notifications@8.3.1
+✔ update android in 471.19ms
+[info] Sync finished in 0.951s
+Android project prepared. Use assembleRelease with NOBITEX_ANDROID_KEYSTORE_PATH, or assembleDebug only for temporary testing.
+        versionCode 7925
+        versionName "7.9.25"
+Matched: native/android/MarketMonitorService.java
+Matched: native/android/NobitexNativePlugin.java
+Matched: native/android/ReportSpool.java
+Matched: native/android/SpotTicket.java
